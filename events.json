@@ -334,6 +334,22 @@
     ]
   },
   {
+    "name": "Ladies Night: Sleigh All Day",
+    "business": "Hazlitt 1852 Vineyards",
+    "start": "2026-12-10",
+    "end": "",
+    "time": "5:00 PM - 8:00 PM",
+    "blurb": "Sip, shop, and enjoy festive fun with the girls. Ugly Christmas sweaters are encouraged, with a prize for best dressed.",
+    "poster": "posters/hazlitt-1852-vineyards-ladies-night-sleigh-all-day-2026.jpg",
+    "url": "http://www.hazlitt1852.com/",
+    "tags": [
+      "Ladies Night",
+      "Holiday",
+      "Shopping",
+      "Wine"
+    ]
+  },
+  {
     "name": "Christmas at the Brewery",
     "business": "Lucky Hare Brewing Company",
     "start": "2026-12-19",
