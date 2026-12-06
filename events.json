@@ -366,6 +366,22 @@
     ]
   },
   {
+    "name": "Holiday Party",
+    "business": "Two Goats Brewing",
+    "start": "2026-12-19",
+    "end": "",
+    "time": "4 - 10 PM",
+    "blurb": "Celebrate the holidays at Two Goats Brewing with live music from Brett Beardslee and Notorious Stringbusters. Enjoy an all-day food special featuring soup, a beef-on-weck slider, and a tap beer for $20, alongside a $1 fundraiser with tap pint donations.",
+    "poster": "posters/two-goats-brewing-holiday-party-2026.png",
+    "url": "http://www.twogoatsbrewing.com/",
+    "tags": [
+      "holiday party",
+      "live music",
+      "craft beer",
+      "fundraiser"
+    ]
+  },
+  {
     "name": "New Year's Eve Dinner",
     "business": "Hector Hideaway",
     "start": "2026-12-31",
