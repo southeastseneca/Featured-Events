@@ -382,6 +382,21 @@
     ]
   },
   {
+    "name": "Fireside for the Holidays",
+    "business": "Diamond on Seneca",
+    "start": "2026-12-19",
+    "end": "",
+    "time": "5 - 7 PM",
+    "blurb": "Enjoy a seated four-course holiday dinner by the grand fireplace with live music by Thomas Hall. Dinner is $69 per person with seatings from 5 to 7 PM. A $20 deposit per person holds your table.",
+    "poster": "posters/diamond-on-seneca-fireside-for-the-holidays-2026.jpg",
+    "url": "https://tinyurl.com/diamondonseneca",
+    "tags": [
+      "holiday",
+      "dinner",
+      "live music"
+    ]
+  },
+  {
     "name": "New Year's Eve Dinner",
     "business": "Hector Hideaway",
     "start": "2026-12-31",
